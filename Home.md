@@ -1,1 +1,4 @@
-Welcome to the promane wiki!
+# **Welcome to the promane wiki!**
+
+ここは「ぷろまね。」のサービス仕様・技術仕様などをまとめたWikiです。  
+右のページ一覧から行きたいページを選択してください。
